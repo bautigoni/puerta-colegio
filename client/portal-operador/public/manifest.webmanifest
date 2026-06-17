@@ -1,0 +1,17 @@
+{
+  "name": "Portal Operador Puerta",
+  "short_name": "Operador",
+  "description": "Control móvil para mensajes y voz en vivo de ingreso escolar.",
+  "start_url": "/operador/",
+  "display": "standalone",
+  "background_color": "#FFF8F0",
+  "theme_color": "#FFB86C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

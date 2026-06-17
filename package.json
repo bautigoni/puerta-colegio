@@ -1,0 +1,40 @@
+{
+  "name": "idea-puerta-ptos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "server",
+    "client/portal-operador",
+    "client/portal-receptor"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,operador,receptor -c green,yellow,magenta \"npm run dev --workspace @school-door/server\" \"npm run dev --workspace @school-door/portal-operador\" \"npm run dev --workspace @school-door/portal-receptor\"",
+    "build": "npm run build --workspace @school-door/shared && npm run build --workspace @school-door/server && npm run build --workspace @school-door/portal-operador && npm run build --workspace @school-door/portal-receptor",
+    "typecheck": "npm run typecheck --workspace @school-door/shared && npm run typecheck --workspace @school-door/server && npm run typecheck --workspace @school-door/portal-operador && npm run typecheck --workspace @school-door/portal-receptor",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "audio:generate": "tsx scripts/generate-audio.ts",
+    "start": "npm run start --workspace @school-door/server"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.18.0",
+    "eslint-config-prettier": "^10.0.1",
+    "globals": "^15.14.0",
+    "msedge-tts": "^2.0.5",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.20.0"
+  },
+  "overrides": {
+    "shell-quote": "1.8.4"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  }
+}

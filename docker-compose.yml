@@ -1,0 +1,12 @@
+services:
+  puerta-colegio:
+    build: .
+    container_name: puerta-colegio
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+    volumes:
+      - ./server/audio:/app/server/audio:ro

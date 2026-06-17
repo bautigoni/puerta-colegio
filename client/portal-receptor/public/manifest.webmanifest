@@ -1,0 +1,17 @@
+{
+  "name": "Portal Receptor Puerta",
+  "short_name": "Receptor",
+  "description": "PC receptora para emitir mensajes y voz en vivo en el ingreso escolar.",
+  "start_url": "/receptor/",
+  "display": "standalone",
+  "background_color": "#FFF8F0",
+  "theme_color": "#B8F2D0",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
